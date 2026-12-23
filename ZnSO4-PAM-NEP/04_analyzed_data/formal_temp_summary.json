@@ -1,0 +1,1868 @@
+[
+  {
+    "name": "1-P0_253K",
+    "base_sys": "1-P0",
+    "T_target": 253,
+    "N": 4479,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 253.01,
+      "T_std": 3.08,
+      "L_mean": 34.757,
+      "rho_mean": 1.1827,
+      "rho_drift_pct": -0.591,
+      "E_drift_meV": -1.231
+    },
+    "bonds": {
+      "SO4_SO": {
+        "min": 1.3963229806324742,
+        "max": 1.644359690037511,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 180.0,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 4.21,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.001
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.532,
+      "CN_PAM_O": 0.0,
+      "CN_SO4_O": 1.073,
+      "CN_total": 5.606,
+      "SSIP_pct": 16.7,
+      "CIP_pct": 29.2,
+      "AGG_pct": 54.2
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.0026,
+        "beta": 0.524,
+        "msd_hi": 1.71
+      },
+      "Zn": {
+        "D": 0.00053,
+        "beta": 0.386,
+        "msd_hi": 0.43
+      },
+      "SO4": {
+        "D": 0.00105,
+        "beta": 0.513,
+        "msd_hi": 0.71
+      },
+      "sigma_NE_mS_cm": 0.265,
+      "t_Zn_ideal": 0.335
+    }
+  },
+  {
+    "name": "1-P0_278K",
+    "base_sys": "1-P0",
+    "T_target": 278,
+    "N": 4479,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 277.97,
+      "T_std": 3.34,
+      "L_mean": 34.755,
+      "rho_mean": 1.183,
+      "rho_drift_pct": -0.642,
+      "E_drift_meV": -1.35
+    },
+    "bonds": {
+      "SO4_SO": {
+        "min": 1.389699477910514,
+        "max": 1.6747727533308583,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 180.0,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 4.19,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.031
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.514,
+      "CN_PAM_O": 0.0,
+      "CN_SO4_O": 1.102,
+      "CN_total": 5.616,
+      "SSIP_pct": 16.8,
+      "CIP_pct": 28.7,
+      "AGG_pct": 54.6
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.02667,
+        "beta": 0.881,
+        "msd_hi": 12.77
+      },
+      "Zn": {
+        "D": 0.00474,
+        "beta": 0.768,
+        "msd_hi": 2.51
+      },
+      "SO4": {
+        "D": 0.00807,
+        "beta": 0.83,
+        "msd_hi": 3.98
+      },
+      "sigma_NE_mS_cm": 1.959,
+      "t_Zn_ideal": 0.37
+    }
+  },
+  {
+    "name": "1-P0_318K",
+    "base_sys": "1-P0",
+    "T_target": 318,
+    "N": 4479,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 318.08,
+      "T_std": 3.85,
+      "L_mean": 34.686,
+      "rho_mean": 1.19,
+      "rho_drift_pct": 0.095,
+      "E_drift_meV": -0.252
+    },
+    "bonds": {
+      "SO4_SO": {
+        "min": 1.3736652964158746,
+        "max": 1.6985762596482503,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 180.0,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 4.19,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.059
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.136,
+      "CN_PAM_O": 0.0,
+      "CN_SO4_O": 1.385,
+      "CN_total": 5.521,
+      "SSIP_pct": 7.5,
+      "CIP_pct": 26.2,
+      "AGG_pct": 66.3
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.31502,
+        "beta": 0.969,
+        "msd_hi": 143.95
+      },
+      "Zn": {
+        "D": 0.06181,
+        "beta": 0.899,
+        "msd_hi": 28.71
+      },
+      "SO4": {
+        "D": 0.0671,
+        "beta": 0.82,
+        "msd_hi": 33.01
+      },
+      "sigma_NE_mS_cm": 17.334,
+      "t_Zn_ideal": 0.479
+    }
+  },
+  {
+    "name": "1-P0_338K",
+    "base_sys": "1-P0",
+    "T_target": 338,
+    "N": 4479,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 338.03,
+      "T_std": 4.16,
+      "L_mean": 34.695,
+      "rho_mean": 1.1891,
+      "rho_drift_pct": -0.052,
+      "E_drift_meV": 0.071
+    },
+    "bonds": {
+      "SO4_SO": {
+        "min": 1.3837838788023793,
+        "max": 1.6920566974296285,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 180.0,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 1.23,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.017
+      }
+    },
+    "zn_phys": {
+      "CN_W": 3.868,
+      "CN_PAM_O": 0.0,
+      "CN_SO4_O": 1.627,
+      "CN_total": 5.495,
+      "SSIP_pct": 1.2,
+      "CIP_pct": 17.1,
+      "AGG_pct": 81.7
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.70623,
+        "beta": 0.991,
+        "msd_hi": 319.44
+      },
+      "Zn": {
+        "D": 0.08134,
+        "beta": 0.741,
+        "msd_hi": 42.43
+      },
+      "SO4": {
+        "D": 0.1073,
+        "beta": 0.74,
+        "msd_hi": 56.82
+      },
+      "sigma_NE_mS_cm": 23.85,
+      "t_Zn_ideal": 0.431
+    }
+  },
+  {
+    "name": "2-P1.5_253K",
+    "base_sys": "2-P1.5",
+    "T_target": 253,
+    "N": 4967,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 253.07,
+      "T_std": 2.93,
+      "L_mean": 35.769,
+      "rho_mean": 1.2093,
+      "rho_drift_pct": 0.012,
+      "E_drift_meV": -0.329
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.3999831286319815,
+        "max": 1.713720273583183,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1892247828336406,
+        "max": 1.3689476199574573,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.2432919677098155,
+        "max": 1.4550698139357532,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9315102550445169,
+        "max": 1.162138692704148,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.984522341431525,
+        "max": 1.2407335832208077,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.3857930173607724,
+        "max": 1.644552860529674,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 109.79,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 0.01,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.0
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.46,
+      "CN_PAM_O": 0.0,
+      "CN_SO4_O": 1.017,
+      "CN_total": 5.477,
+      "SSIP_pct": 37.6,
+      "CIP_pct": 21.0,
+      "AGG_pct": 41.4
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.00263,
+        "beta": 0.573,
+        "msd_hi": 1.61
+      },
+      "Zn": {
+        "D": 0.00052,
+        "beta": 0.381,
+        "msd_hi": 0.42
+      },
+      "SO4": {
+        "D": 0.00059,
+        "beta": 0.378,
+        "msd_hi": 0.49
+      },
+      "sigma_NE_mS_cm": 0.171,
+      "t_Zn_ideal": 0.468
+    }
+  },
+  {
+    "name": "2-P1.5_278K",
+    "base_sys": "2-P1.5",
+    "T_target": 278,
+    "N": 4967,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 278.05,
+      "T_std": 3.22,
+      "L_mean": 35.751,
+      "rho_mean": 1.2111,
+      "rho_drift_pct": -0.183,
+      "E_drift_meV": -0.251
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.3816587988626186,
+        "max": 1.724746193174453,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1774830438408916,
+        "max": 1.3746443735421598,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.244783710425152,
+        "max": 1.4528377468585572,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9248371262166181,
+        "max": 1.167727978658064,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.988243574025321,
+        "max": 1.2438771979074592,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.3838102785086923,
+        "max": 1.6600639763309917,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 108.84,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 0.03,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.0
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.599,
+      "CN_PAM_O": 0.0,
+      "CN_SO4_O": 1.038,
+      "CN_total": 5.637,
+      "SSIP_pct": 37.6,
+      "CIP_pct": 20.8,
+      "AGG_pct": 41.7
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.01571,
+        "beta": 0.777,
+        "msd_hi": 8.01
+      },
+      "Zn": {
+        "D": 0.0026,
+        "beta": 0.667,
+        "msd_hi": 1.44
+      },
+      "SO4": {
+        "D": 0.00177,
+        "beta": 0.446,
+        "msd_hi": 1.31
+      },
+      "sigma_NE_mS_cm": 0.614,
+      "t_Zn_ideal": 0.595
+    }
+  },
+  {
+    "name": "2-P1.5_318K",
+    "base_sys": "2-P1.5",
+    "T_target": 318,
+    "N": 4967,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 318.01,
+      "T_std": 3.64,
+      "L_mean": 35.709,
+      "rho_mean": 1.2154,
+      "rho_drift_pct": 0.151,
+      "E_drift_meV": -0.115
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.3927736042611245,
+        "max": 1.7681685040335637,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1784291849030648,
+        "max": 1.376459776353662,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.2331161575377285,
+        "max": 1.4655582351863752,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9168311281798962,
+        "max": 1.1757807784544445,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9784667106006847,
+        "max": 1.2780952210977221,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.3839482624534793,
+        "max": 1.6604045213267615,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 105.72,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 0.02,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.0
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.421,
+      "CN_PAM_O": 0.0,
+      "CN_SO4_O": 1.168,
+      "CN_total": 5.588,
+      "SSIP_pct": 27.0,
+      "CIP_pct": 26.1,
+      "AGG_pct": 46.9
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.272,
+        "beta": 0.971,
+        "msd_hi": 123.95
+      },
+      "Zn": {
+        "D": 0.05347,
+        "beta": 0.989,
+        "msd_hi": 24.2
+      },
+      "SO4": {
+        "D": 0.05477,
+        "beta": 0.928,
+        "msd_hi": 25.4
+      },
+      "sigma_NE_mS_cm": 13.342,
+      "t_Zn_ideal": 0.494
+    }
+  },
+  {
+    "name": "2-P1.5_338K",
+    "base_sys": "2-P1.5",
+    "T_target": 338,
+    "N": 4967,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 338.02,
+      "T_std": 3.91,
+      "L_mean": 35.734,
+      "rho_mean": 1.2128,
+      "rho_drift_pct": 0.261,
+      "E_drift_meV": -0.345
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.383501185209467,
+        "max": 1.7721749200039847,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.163792580937944,
+        "max": 1.3900249400207212,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.2288514177461798,
+        "max": 1.4960644055536207,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9198628377358614,
+        "max": 1.1948767714421549,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9773643340937407,
+        "max": 1.3031124689809626,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.3793889996842592,
+        "max": 1.7164180723531008,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 108.72,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 4.22,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.051
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.098,
+      "CN_PAM_O": 0.0,
+      "CN_SO4_O": 1.358,
+      "CN_total": 5.456,
+      "SSIP_pct": 22.8,
+      "CIP_pct": 29.6,
+      "AGG_pct": 47.6
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.58817,
+        "beta": 0.978,
+        "msd_hi": 267.07
+      },
+      "Zn": {
+        "D": 0.1257,
+        "beta": 0.973,
+        "msd_hi": 56.4
+      },
+      "SO4": {
+        "D": 0.1019,
+        "beta": 0.868,
+        "msd_hi": 49.3
+      },
+      "sigma_NE_mS_cm": 26.338,
+      "t_Zn_ideal": 0.552
+    }
+  },
+  {
+    "name": "3-P3.0_253K",
+    "base_sys": "3-P3.0",
+    "T_target": 253,
+    "N": 5455,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 252.95,
+      "T_std": 2.8,
+      "L_mean": 36.723,
+      "rho_mean": 1.2321,
+      "rho_drift_pct": -0.014,
+      "E_drift_meV": -0.513
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.405394348267483,
+        "max": 1.7386426406416724,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1790534565893647,
+        "max": 1.3910974528967621,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.240078635354262,
+        "max": 1.4602387556628063,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9149160403747889,
+        "max": 1.166658049065592,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9896907647389137,
+        "max": 1.244970467171708,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.3936787089415894,
+        "max": 1.645293222150681,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 108.36,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 0.01,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.0
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.543,
+      "CN_PAM_O": 0.084,
+      "CN_SO4_O": 0.946,
+      "CN_total": 5.573,
+      "SSIP_pct": 37.5,
+      "CIP_pct": 33.3,
+      "AGG_pct": 29.2
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.00354,
+        "beta": 0.615,
+        "msd_hi": 2.08
+      },
+      "Zn": {
+        "D": 0.00046,
+        "beta": 0.364,
+        "msd_hi": 0.39
+      },
+      "SO4": {
+        "D": 0.0009,
+        "beta": 0.537,
+        "msd_hi": 0.58
+      },
+      "sigma_NE_mS_cm": 0.194,
+      "t_Zn_ideal": 0.338
+    }
+  },
+  {
+    "name": "3-P3.0_278K",
+    "base_sys": "3-P3.0",
+    "T_target": 278,
+    "N": 5455,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 277.99,
+      "T_std": 3.08,
+      "L_mean": 36.717,
+      "rho_mean": 1.2327,
+      "rho_drift_pct": 0.642,
+      "E_drift_meV": 0.493
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.3951281940608158,
+        "max": 1.7406391022456724,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1795259503883992,
+        "max": 1.3843395094133002,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.2409557153007436,
+        "max": 1.460981225241585,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9293260183938181,
+        "max": 1.1665357474116391,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9822073704813931,
+        "max": 1.2600746187043752,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.3935664908109207,
+        "max": 1.6675040213334262,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 109.62,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 0.01,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.0
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.599,
+      "CN_PAM_O": 0.043,
+      "CN_SO4_O": 0.97,
+      "CN_total": 5.612,
+      "SSIP_pct": 33.5,
+      "CIP_pct": 37.4,
+      "AGG_pct": 29.1
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.02266,
+        "beta": 0.867,
+        "msd_hi": 10.93
+      },
+      "Zn": {
+        "D": 0.0031,
+        "beta": 0.664,
+        "msd_hi": 1.75
+      },
+      "SO4": {
+        "D": 0.00507,
+        "beta": 0.79,
+        "msd_hi": 2.57
+      },
+      "sigma_NE_mS_cm": 1.06,
+      "t_Zn_ideal": 0.379
+    }
+  },
+  {
+    "name": "3-P3.0_318K",
+    "base_sys": "3-P3.0",
+    "T_target": 318,
+    "N": 5455,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 318.01,
+      "T_std": 3.55,
+      "L_mean": 36.718,
+      "rho_mean": 1.2326,
+      "rho_drift_pct": 0.501,
+      "E_drift_meV": -0.389
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.3832012254330568,
+        "max": 1.7680493395934225,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1807176384626157,
+        "max": 1.3800691562733567,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.2249052448616629,
+        "max": 1.4780066812697221,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9219361380617921,
+        "max": 1.1915266491792846,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9722033163138761,
+        "max": 1.281517274995337,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.3759588429074567,
+        "max": 1.6711056137932268,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 107.58,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 0.01,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.0
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.387,
+      "CN_PAM_O": 0.061,
+      "CN_SO4_O": 1.103,
+      "CN_total": 5.55,
+      "SSIP_pct": 23.7,
+      "CIP_pct": 29.7,
+      "AGG_pct": 46.7
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.22244,
+        "beta": 0.945,
+        "msd_hi": 102.13
+      },
+      "Zn": {
+        "D": 0.03606,
+        "beta": 0.913,
+        "msd_hi": 16.81
+      },
+      "SO4": {
+        "D": 0.03596,
+        "beta": 0.805,
+        "msd_hi": 18.02
+      },
+      "sigma_NE_mS_cm": 8.165,
+      "t_Zn_ideal": 0.501
+    }
+  },
+  {
+    "name": "3-P3.0_338K",
+    "base_sys": "3-P3.0",
+    "T_target": 338,
+    "N": 5455,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 338.03,
+      "T_std": 3.73,
+      "L_mean": 36.741,
+      "rho_mean": 1.2303,
+      "rho_drift_pct": 0.196,
+      "E_drift_meV": -1.16
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.3873616541071332,
+        "max": 1.7734764981441598,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1734944881817362,
+        "max": 1.389524748666626,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.2312363166351203,
+        "max": 1.4715010793734464,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9120473521938287,
+        "max": 1.199008940485953,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9736652196334444,
+        "max": 1.2721432135089092,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.3848038754109249,
+        "max": 1.6800340712111779,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 107.0,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 0.03,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.0
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.1,
+      "CN_PAM_O": 0.092,
+      "CN_SO4_O": 1.274,
+      "CN_total": 5.466,
+      "SSIP_pct": 19.8,
+      "CIP_pct": 25.4,
+      "AGG_pct": 54.8
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.4959,
+        "beta": 0.975,
+        "msd_hi": 225.78
+      },
+      "Zn": {
+        "D": 0.06251,
+        "beta": 0.903,
+        "msd_hi": 29.54
+      },
+      "SO4": {
+        "D": 0.04465,
+        "beta": 0.736,
+        "msd_hi": 23.94
+      },
+      "sigma_NE_mS_cm": 11.409,
+      "t_Zn_ideal": 0.583
+    }
+  },
+  {
+    "name": "4-P4.5_253K",
+    "base_sys": "4-P4.5",
+    "T_target": 253,
+    "N": 5943,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 253.05,
+      "T_std": 2.69,
+      "L_mean": 37.553,
+      "rho_mean": 1.2594,
+      "rho_drift_pct": 0.469,
+      "E_drift_meV": -0.004
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.3950200041001908,
+        "max": 1.7244752765911298,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1788784852808114,
+        "max": 1.3772136772004346,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.2433541790327465,
+        "max": 1.4497154333213227,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9270917046416772,
+        "max": 1.1607424843310779,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9852559693499724,
+        "max": 1.2452994424910229,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.3898421457267973,
+        "max": 1.6485728575503689,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 108.49,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 0.01,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.0
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.912,
+      "CN_PAM_O": 0.042,
+      "CN_SO4_O": 0.74,
+      "CN_total": 5.694,
+      "SSIP_pct": 50.0,
+      "CIP_pct": 8.3,
+      "AGG_pct": 41.7
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.00287,
+        "beta": 0.559,
+        "msd_hi": 1.79
+      },
+      "Zn": {
+        "D": 0.00036,
+        "beta": 0.315,
+        "msd_hi": 0.35
+      },
+      "SO4": {
+        "D": 0.00034,
+        "beta": 0.292,
+        "msd_hi": 0.34
+      },
+      "sigma_NE_mS_cm": 0.093,
+      "t_Zn_ideal": 0.514
+    }
+  },
+  {
+    "name": "4-P4.5_278K",
+    "base_sys": "4-P4.5",
+    "T_target": 278,
+    "N": 5943,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 277.98,
+      "T_std": 2.94,
+      "L_mean": 37.604,
+      "rho_mean": 1.2543,
+      "rho_drift_pct": 0.168,
+      "E_drift_meV": -0.131
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.3785484111232214,
+        "max": 1.7627404049078863,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1766008760405045,
+        "max": 1.3812074739416997,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.234250403135368,
+        "max": 1.4719027535371738,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9155769669950722,
+        "max": 1.1638238438352762,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9858549887844555,
+        "max": 1.2528538542944154,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.3811647197494414,
+        "max": 1.6632598445809346,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 108.66,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 0.03,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.0
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.928,
+      "CN_PAM_O": 0.042,
+      "CN_SO4_O": 0.756,
+      "CN_total": 5.726,
+      "SSIP_pct": 50.1,
+      "CIP_pct": 8.4,
+      "AGG_pct": 41.5
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.01386,
+        "beta": 0.786,
+        "msd_hi": 7.03
+      },
+      "Zn": {
+        "D": 0.00144,
+        "beta": 0.496,
+        "msd_hi": 0.99
+      },
+      "SO4": {
+        "D": 0.00329,
+        "beta": 0.709,
+        "msd_hi": 1.78
+      },
+      "sigma_NE_mS_cm": 0.571,
+      "t_Zn_ideal": 0.304
+    }
+  },
+  {
+    "name": "4-P4.5_318K",
+    "base_sys": "4-P4.5",
+    "T_target": 318,
+    "N": 5943,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 317.99,
+      "T_std": 3.36,
+      "L_mean": 37.644,
+      "rho_mean": 1.2503,
+      "rho_drift_pct": -0.06,
+      "E_drift_meV": -0.17
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.387115890682282,
+        "max": 1.786082659466835,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1694751752279282,
+        "max": 1.377578922415668,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.2365008508404185,
+        "max": 1.4763088113736154,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9155048534579872,
+        "max": 1.1966161391219732,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9739878584604247,
+        "max": 1.2714901307315207,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.3770644219367356,
+        "max": 1.6790158981196681,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 107.15,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 0.03,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.0
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.7,
+      "CN_PAM_O": 0.022,
+      "CN_SO4_O": 0.906,
+      "CN_total": 5.628,
+      "SSIP_pct": 41.6,
+      "CIP_pct": 10.3,
+      "AGG_pct": 48.1
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.17776,
+        "beta": 0.928,
+        "msd_hi": 83.01
+      },
+      "Zn": {
+        "D": 0.01822,
+        "beta": 0.697,
+        "msd_hi": 9.95
+      },
+      "SO4": {
+        "D": 0.017,
+        "beta": 0.605,
+        "msd_hi": 10.05
+      },
+      "sigma_NE_mS_cm": 3.706,
+      "t_Zn_ideal": 0.517
+    }
+  },
+  {
+    "name": "4-P4.5_338K",
+    "base_sys": "4-P4.5",
+    "T_target": 338,
+    "N": 5943,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 337.98,
+      "T_std": 3.56,
+      "L_mean": 37.678,
+      "rho_mean": 1.247,
+      "rho_drift_pct": 0.264,
+      "E_drift_meV": -1.043
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.372248587542355,
+        "max": 1.7926480356720813,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1643877012895032,
+        "max": 1.4127698662365722,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.234770929584804,
+        "max": 1.4678334590241215,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9157973556629757,
+        "max": 1.2299987101038503,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9726516661475169,
+        "max": 1.27115827218806,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.3833009774669223,
+        "max": 1.7017294449771032,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 107.51,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 0.07,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.001
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.474,
+      "CN_PAM_O": 0.001,
+      "CN_SO4_O": 1.064,
+      "CN_total": 5.539,
+      "SSIP_pct": 38.7,
+      "CIP_pct": 6.4,
+      "AGG_pct": 54.9
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.41186,
+        "beta": 0.966,
+        "msd_hi": 188.13
+      },
+      "Zn": {
+        "D": 0.06714,
+        "beta": 0.984,
+        "msd_hi": 30.33
+      },
+      "SO4": {
+        "D": 0.06515,
+        "beta": 0.948,
+        "msd_hi": 29.79
+      },
+      "sigma_NE_mS_cm": 13.062,
+      "t_Zn_ideal": 0.508
+    }
+  },
+  {
+    "name": "5-P6.0_253K",
+    "base_sys": "5-P6.0",
+    "T_target": 253,
+    "N": 6431,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 253.0,
+      "T_std": 2.58,
+      "L_mean": 38.5,
+      "rho_mean": 1.2683,
+      "rho_drift_pct": 0.174,
+      "E_drift_meV": -0.378
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.3833888849735136,
+        "max": 1.7506018142093935,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1770891055302872,
+        "max": 1.3811247800559636,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.2465743760374366,
+        "max": 1.4703743511656728,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9292966254950007,
+        "max": 1.1802861692360305,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9888656964187077,
+        "max": 1.2700246424678687,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.388684585523947,
+        "max": 1.6911131478616854,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 109.55,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 4.18,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.695
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.91,
+      "CN_PAM_O": 0.0,
+      "CN_SO4_O": 0.639,
+      "CN_total": 5.549,
+      "SSIP_pct": 45.9,
+      "CIP_pct": 54.1,
+      "AGG_pct": 0.0
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.00233,
+        "beta": 0.538,
+        "msd_hi": 1.48
+      },
+      "Zn": {
+        "D": 0.00052,
+        "beta": 0.426,
+        "msd_hi": 0.38
+      },
+      "SO4": {
+        "D": 0.00068,
+        "beta": 0.425,
+        "msd_hi": 0.5
+      },
+      "sigma_NE_mS_cm": 0.148,
+      "t_Zn_ideal": 0.433
+    }
+  },
+  {
+    "name": "5-P6.0_278K",
+    "base_sys": "5-P6.0",
+    "T_target": 278,
+    "N": 6431,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 278.02,
+      "T_std": 2.81,
+      "L_mean": 38.528,
+      "rho_mean": 1.2655,
+      "rho_drift_pct": 0.412,
+      "E_drift_meV": -0.269
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.3920947026228883,
+        "max": 1.7537483649650794,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1793721214256163,
+        "max": 1.383997922873175,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.2397491423063076,
+        "max": 1.4620629250270263,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9228416922543662,
+        "max": 1.18929299384167,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9785697658876863,
+        "max": 1.2536020499270177,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.39187688596133,
+        "max": 1.6545948433842925,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 108.54,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 4.18,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.008
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.942,
+      "CN_PAM_O": 0.0,
+      "CN_SO4_O": 0.609,
+      "CN_total": 5.552,
+      "SSIP_pct": 43.9,
+      "CIP_pct": 52.2,
+      "AGG_pct": 3.9
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.01392,
+        "beta": 0.817,
+        "msd_hi": 6.94
+      },
+      "Zn": {
+        "D": 0.00293,
+        "beta": 0.801,
+        "msd_hi": 1.49
+      },
+      "SO4": {
+        "D": 0.00291,
+        "beta": 0.695,
+        "msd_hi": 1.57
+      },
+      "sigma_NE_mS_cm": 0.656,
+      "t_Zn_ideal": 0.502
+    }
+  },
+  {
+    "name": "5-P6.0_318K",
+    "base_sys": "5-P6.0",
+    "T_target": 318,
+    "N": 6431,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 317.97,
+      "T_std": 3.23,
+      "L_mean": 38.539,
+      "rho_mean": 1.2644,
+      "rho_drift_pct": 0.473,
+      "E_drift_meV": -0.783
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.3813247267711686,
+        "max": 1.7784099965772182,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1696956395683686,
+        "max": 1.388507445473166,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.235268674961488,
+        "max": 1.4825228665502155,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9061120408426504,
+        "max": 1.2068726477551026,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9724730611682532,
+        "max": 1.2778657574164987,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.3784665130050902,
+        "max": 1.718631530339096,
+        "bad_frames": 0,
+        "first": null
+      }
+    },
+    "amide_angle": {
+      "min": 108.18,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 1.41,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.137
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.912,
+      "CN_PAM_O": 0.0,
+      "CN_SO4_O": 0.683,
+      "CN_total": 5.595,
+      "SSIP_pct": 44.0,
+      "CIP_pct": 42.3,
+      "AGG_pct": 13.7
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.15314,
+        "beta": 0.928,
+        "msd_hi": 71.08
+      },
+      "Zn": {
+        "D": 0.01752,
+        "beta": 0.724,
+        "msd_hi": 9.33
+      },
+      "SO4": {
+        "D": 0.01396,
+        "beta": 0.662,
+        "msd_hi": 7.67
+      },
+      "sigma_NE_mS_cm": 3.087,
+      "t_Zn_ideal": 0.557
+    }
+  },
+  {
+    "name": "5-P6.0_338K",
+    "base_sys": "5-P6.0",
+    "T_target": 338,
+    "N": 6431,
+    "total_frames": 2000,
+    "thermo": {
+      "rows": 20000,
+      "finite": true,
+      "T_mean": 337.91,
+      "T_std": 3.44,
+      "L_mean": 38.59,
+      "rho_mean": 1.2595,
+      "rho_drift_pct": 0.334,
+      "E_drift_meV": -0.784
+    },
+    "bonds": {
+      "PAM_CC": {
+        "min": 1.3775627193202884,
+        "max": 1.7601174259667616,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CO": {
+        "min": 1.1654397502474718,
+        "max": 1.3877087507969892,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CN": {
+        "min": 1.232864375494231,
+        "max": 1.487038585791571,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_NH": {
+        "min": 0.9114762770744277,
+        "max": 1.2049156570282142,
+        "bad_frames": 0,
+        "first": null
+      },
+      "PAM_CH": {
+        "min": 0.9728310082533095,
+        "max": 1.2939064947295182,
+        "bad_frames": 0,
+        "first": null
+      },
+      "SO4_SO": {
+        "min": 1.371238469594947,
+        "max": 1.7782609485222944,
+        "bad_frames": 1,
+        "first": [
+          "prod",
+          1041.0,
+          2072,
+          2074,
+          1.7783
+        ]
+      }
+    },
+    "amide_angle": {
+      "min": 105.69,
+      "lt105_frames": 0
+    },
+    "short_contacts": {
+      "frame_counts": {},
+      "examples": {}
+    },
+    "topology": {
+      "distinct_counts": {},
+      "prod_avg": {
+        "OH_nearZn_pct_Zn": 3.84,
+        "PAM_NH3plus": 0.0,
+        "SO4_H": 0.327
+      }
+    },
+    "zn_phys": {
+      "CN_W": 4.637,
+      "CN_PAM_O": 0.0,
+      "CN_SO4_O": 0.906,
+      "CN_total": 5.543,
+      "SSIP_pct": 26.3,
+      "CIP_pct": 34.6,
+      "AGG_pct": 39.1
+    },
+    "transport": {
+      "H2O": {
+        "D": 0.32298,
+        "beta": 0.936,
+        "msd_hi": 149.88
+      },
+      "Zn": {
+        "D": 0.03643,
+        "beta": 0.767,
+        "msd_hi": 18.41
+      },
+      "SO4": {
+        "D": 0.04051,
+        "beta": 0.787,
+        "msd_hi": 21.01
+      },
+      "sigma_NE_mS_cm": 7.072,
+      "t_Zn_ideal": 0.473
+    }
+  }
+]

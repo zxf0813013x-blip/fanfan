@@ -1,0 +1,30 @@
+NCORE = 4
+KPAR = 1
+SYSTEM = ZnSO4_PAM_H2O_single_point
+
+ISTART = 0
+ICHARG = 2
+GGA = PE
+IVDW = 12
+
+ENCUT = 520
+PREC = Accurate
+EDIFF = 1E-6
+NELM = 150
+ALGO = Normal
+
+ISMEAR = 0
+SIGMA = 0.05
+ISPIN = 1
+ISYM = 0
+
+LREAL = .FALSE.
+LASPH = .TRUE.
+ADDGRID = .TRUE.
+
+IBRION = -1
+NSW = 0
+ISIF = 2
+
+LWAVE = .FALSE.
+LCHARG = .FALSE.

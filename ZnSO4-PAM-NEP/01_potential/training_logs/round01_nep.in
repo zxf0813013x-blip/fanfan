@@ -1,0 +1,22 @@
+version 4
+type 6 H O Zn S C N
+cutoff 6 4
+n_max 6 6
+basis_size 8 8
+l_max 4 1 0
+neuron 64
+
+lambda_e 1.0
+lambda_f 1.0
+lambda_v 0.1
+weight_decay 0.0001
+
+batch 8
+epoch 600
+lr 0.001
+lr_scheduler plateau
+scheduler_patience 20
+scheduler_factor 0.7
+stop_lr 0.000001
+early_stop 0
+stage2 0

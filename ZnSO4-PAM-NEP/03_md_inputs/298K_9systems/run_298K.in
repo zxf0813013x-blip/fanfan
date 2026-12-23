@@ -1,0 +1,41 @@
+potential nep.txt
+velocity 50
+time_step 0.2
+
+# Stage 0: 20 ps gentle low-T small-step relaxation (replaces FIRE to avoid overshoot)
+ensemble nvt_bdp 50 50 100
+dump_thermo 500
+dump_xyz 5000 pre_relax.xyz
+run 100000
+
+# Stage 1: 50 ps NVT ramp 50 -> 298 K
+time_step 0.5
+ensemble nvt_bdp 50 298 200
+dump_thermo 200
+dump_xyz 2000 ramp.xyz
+run 100000
+
+# Stage 2: 150 ps NPT compression at 298 K, 1 bar
+ensemble npt_scr 298 298 200 0.0001 2.0 2000
+dump_thermo 200
+dump_xyz 2000 npt_initial.xyz
+run 300000
+
+# Stage 3: 300 ps NVT mixing at 298 K (no 380 K anneal)
+ensemble nvt_bdp 298 298 200
+dump_thermo 200
+dump_xyz 2000 nvt_mix.xyz
+run 600000
+
+# Stage 4: 400 ps NPT equilibration at 298 K, 1 bar
+ensemble npt_scr 298 298 200 0.0001 2.0 2000
+dump_thermo 200
+dump_xyz 2000 eq.xyz
+run 800000
+
+# Stage 5: 3.0 ns NPT formal production at 298 K, 1 bar
+ensemble npt_scr 298 298 200 0.0001 2.0 2000
+dump_thermo 200
+dump_xyz 2000 prod.xyz
+dump_restart 200000
+run 6000000

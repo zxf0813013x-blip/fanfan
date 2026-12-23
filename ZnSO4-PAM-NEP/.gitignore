@@ -1,0 +1,22 @@
+# Local GPUMD execution outputs
+runs/
+*.log
+md.log
+thermo.out
+pre_relax.xyz
+ramp.xyz
+npt_initial.xyz
+nvt_mix.xyz
+eq.xyz
+prod.xyz
+vdos.xyz
+restart.xyz
+
+# Decompressed large training set (keep .xyz.xz tracked)
+02_datasets/train_13421frames.xyz
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

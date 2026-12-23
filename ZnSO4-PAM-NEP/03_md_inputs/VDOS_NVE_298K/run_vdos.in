@@ -1,0 +1,13 @@
+potential nep.txt
+time_step 0.5
+
+# Stage 1: 5 ps brief NVT settle at 298 K (fixed equilibrated box from restart.xyz)
+ensemble nvt_bdp 298 298 200
+dump_thermo 200
+run 10000
+
+# Stage 2: 24 ps pure NVE high-frequency velocity dump (every 3 fs -> Nyquist 5559 cm^-1)
+ensemble nve
+dump_thermo 200
+dump_xyz 6 vdos.xyz velocity
+run 48000

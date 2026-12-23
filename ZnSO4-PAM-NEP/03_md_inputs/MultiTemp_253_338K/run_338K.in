@@ -1,0 +1,21 @@
+potential nep.txt
+time_step 0.5
+
+# Stage 1: 100 ps NVT ramp 298 K -> 338 K
+ensemble nvt_bdp 298 338 200
+dump_thermo 200
+dump_xyz 2000 ramp.xyz
+run 200000
+
+# Stage 2: 400 ps NPT equilibration at 338 K, 1 bar
+ensemble npt_scr 338 338 200 0.0001 2.0 2000
+dump_thermo 200
+dump_xyz 2000 eq.xyz
+run 800000
+
+# Stage 3: 1.5 ns NPT production at 338 K, 1 bar (total 2.0 ns)
+ensemble npt_scr 338 338 200 0.0001 2.0 2000
+dump_thermo 200
+dump_xyz 2000 prod.xyz
+dump_restart 200000
+run 3000000
