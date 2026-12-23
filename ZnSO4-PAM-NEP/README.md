@@ -10,7 +10,7 @@ This repository provides the complete computational reproducibility package—in
 
 ---
 
-## Key Highlights.
+## Key Highlights
 
 - **Six-element aqueous polymer–salt potential (`H, O, Zn, S, C, N`)**: Trained via 5 rounds of active learning (`7,488 → 13,421` DFT frames) against PAW-PBE+D3(BJ) (`ENCUT = 520 eV`) reference calculations.
 - **Custom 17-pair flexible ZBL short-range core**: Active on all 17 heavy/ionic pairs and disabled on the 4 covalent hydrogen pairs (`H–H`, `H–O`, `H–C`, `H–N`) to guarantee zero bond-cleavage events across all 38 formal trajectories while preserving accurate $\text{O–H}$ / $\text{N–H}$ / $\text{C–H}$ vibrational spectra.
