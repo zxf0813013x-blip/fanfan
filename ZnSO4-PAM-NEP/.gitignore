@@ -1,3 +1,5 @@
+# Ignore large local MD outputs, temporary logs, decompressed datasets, and cache files
+# so they are not accidentally uploaded to GitHub after running simulations.
 # Local GPUMD execution outputs
 runs/
 *.log
