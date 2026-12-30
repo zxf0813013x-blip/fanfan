@@ -1,6 +1,6 @@
 # Machine-Learning Neuroevolution Potential Simulations of Aqueous $\text{ZnSO}_4$–PAM Hydrogel Electrolytes (NEP-4 + 17-Pair Flexible ZBL)
 
-![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-red.svg)](../LICENSE)
 [![Engine: GPUMD](https://img.shields.io/badge/MD%20Engine-GPUMD-brightgreen.svg)](https://github.com/brucefan1983/GPUMD)
 [![Potential: NEP-4 + ZBL](https://img.shields.io/badge/Potential-NEP--4%20%2B%2017--pair%20ZBL-orange.svg)](01_potential/nep.txt)
 
@@ -161,4 +161,4 @@ Because raw atomic trajectories (`prod.xyz` and 3-fs `vdos.xyz`) total ~43 GB an
 
 ## License
 
-This repository is released under the MIT License. If you use this potential, dataset, or simulation setup in your work, please cite the accompanying manuscript and [GPUMD](https://github.com/brucefan1983/GPUMD).
+This repository (including the NEP-4 + ZBL potential, DFT datasets, MD inputs, analyzed summaries, and scripts) is released under the **Academic Non-Commercial License ([CC BY-NC 4.0](../LICENSE))** strictly for **non-commercial academic research, scientific reproducibility, and educational sharing**. **Any commercial use, commercial redistribution, or integration into commercial products, software, or services is strictly prohibited** without prior written permission from the authors. If you use this potential, dataset, or simulation setup in academic work, please cite the accompanying manuscript and [GPUMD](https://github.com/brucefan1983/GPUMD).
